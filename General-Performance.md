@@ -1,0 +1,3 @@
+This works by running two expanding circles and stopping when they intersect. This has a clear performance bound in terms of each iteration step: the worst case is that the nodes are an exact circle (no obstructions so far), which has a size proportionate to the width. The steps will be proportionate to the final path cost - some number between `width * sqrt(2)` (no obstructions) and `width^2` (having to hit every single node).
+
+That means O(n^3) with respect to nodes, or O(n ^ 1.5) with respect to path length.
