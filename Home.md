@@ -9,8 +9,6 @@ So that raised the question, would there have been a viable way to do it without
 ## TODO
 
 * Implement true 4-bit mode
-* Dogfood - straight line mode (no timeouts)
-
 * Drop x/y
 
 * Replace cost sort with plain min
